@@ -3,7 +3,7 @@
   <h1>拾音 · Shiyin</h1>
   <p><strong>记得画面的感觉，想不起曲名？从场景、情绪和节奏开始找。</strong></p>
   <p>面向视频创作者的本地 AI 配乐库，自动分类、打标签，帮你从海量素材中选出合适的音乐。</p>
-  <p><a href="https://github.com/yubaooo/Shiyin/releases/latest/download/Shiyin-Windows.zip"><strong>↓ 下载 Windows 便携版</strong></a>　 ·　 <a href="https://github.com/yubaooo/Shiyin/releases">版本记录</a>　 ·　 <a href="https://github.com/yubaooo/Shiyin/issues">反馈问题</a></p>
+  <p><a href="https://github.com/yubaooo/Shiyin/releases/latest/download/Shiyin-Windows.zip"><strong>↓ 下载 Windows 便携版</strong></a>　 ·　 <a href="https://github.com/yubaooo/Shiyin/releases">版本记录</a></p>
   <p>Windows 10 / 11 x64　 ·　 解压即用　 ·　 音频在本机分析</p>
 </div>
 
