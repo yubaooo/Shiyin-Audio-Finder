@@ -44,4 +44,4 @@
 
 ## 反馈
 
-欢迎通过 邮箱 zihaobao@foxmail.com 进行反馈
+欢迎通过邮箱 [zihaobao@foxmail.com](mailto:zihaobao@foxmail.com) 反馈问题或提出建议。
