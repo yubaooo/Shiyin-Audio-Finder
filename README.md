@@ -42,4 +42,6 @@
 
 感谢 Google YAMNet、ONNX Runtime、NumPy、Python、Lucide 等项目及贡献者。各组件适用各自的许可，详见「设置 → 第三方开源声明」。
 
+## 反馈
+
 欢迎通过 邮箱 zihaobao@foxmail.com 进行反馈
