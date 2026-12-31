@@ -38,7 +38,7 @@
 
 ## 第三方软件与许可
 
-拾音检索器使用 [FFmpeg](https://ffmpeg.org/) 独立命令行工具处理音频，适用 [GNU LGPL 2.1 或更高版本](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)。[v1.0.0 完整发行包](https://github.com/yubaooo/Shiyin-Audio-Finder/releases/download/v1.0.0/Shiyin-Windows.zip) 的 runtime/media 目录包含 FFmpeg 8.1.4 对应源码、构建脚本和替换说明。
+拾音检索器使用 [FFmpeg](https://ffmpeg.org/) 独立命令行工具处理音频，适用 [GNU LGPL 2.1 或更高版本](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)。[v1.0 完整发行包](https://github.com/yubaooo/Shiyin-Audio-Finder/releases/download/v1.0/Shiyin-Windows.zip) 的 runtime/media 目录包含 FFmpeg 8.1.4 对应源码、构建脚本和替换说明。
 
 感谢 Google YAMNet、ONNX Runtime、NumPy、Python、Lucide 等项目及贡献者。各组件适用各自的许可，详见「设置 → 第三方开源声明」。
 
